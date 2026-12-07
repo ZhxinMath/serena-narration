@@ -1,0 +1,4 @@
+interface:
+  display_name: "Serena 科普配音"
+  short_description: "用固定 Serena 参考声线生成中文旁白，逐段核验音高和音色"
+  default_prompt: "请用 $serena-narration 为这份稿件生成统一声线的中文旁白。"
